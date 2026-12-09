@@ -1,6 +1,6 @@
 ## Hi, I'm Walter 👋
 
-I build AI agents that do real work, and the checks that prove they did it. Based in Santiago, Chile.
+I build agentic workflows: AI agents that take on real tasks in finance, payments and voice. Based in Santiago, Chile.
 
 ### 🏆 [finple](https://github.com/Walter102202/finple) · Winner, Claude Impact Lab Chile 2026
 
