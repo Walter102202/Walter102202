@@ -30,7 +30,7 @@ I build agentic workflows: AI agents that take on real tasks in finance, payment
 
 **Problem:** companies test their voice agents by calling them themselves, so they never hear how real callers dictate an ID or a phone number.
 
-**Solution:** a test that calls an ElevenLabs voice agent with Chilean voices, scores it from 0 to 100 and shows where each call failed.
+**Solution:** a test that calls an ElevenLabs voice agent with Chilean Spanish audio, scores it from 0 to 100 and shows where each call failed.
 
 ### [DealingWith](https://github.com/Walter102202/dealingwith-agent) · PayPal AI Hackathon 2026
 
