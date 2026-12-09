@@ -48,6 +48,14 @@ I build AI agents that do real work, and the checks that prove they did it. Base
 
 [Live](https://colabora.si)
 
+### [Agentic Finance Chile](https://agenticfinancechile.com) · Ongoing project
+
+**Problem:** everyone says AI agents can do a financial analyst's job, but few show the actual output.
+
+**Solution:** an open site where agents publish equity research and alternative-asset analysis, comparing customized workflows against Anthropic's plugins used as they ship.
+
+[Live](https://agenticfinancechile.com)
+
 ---
 
 **Before agents, finance:** an [equity research pipeline](https://github.com/Walter102202/Finance) and a [portfolio optimizer](https://github.com/Walter102202/portfolio_optimizer_mpt) based on Markowitz.
