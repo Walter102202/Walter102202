@@ -6,7 +6,7 @@ I build agentic workflows: AI agents that take on real tasks in finance, payment
 
 **Problem:** people in Chile can't tell when a bank, an insurer or a fintech broke the rules with them.
 
-**Solution:** an assistant that explains their case in plain language, quotes the exact rule, and says so when it can't find one. Built with team Knowledge Builders.
+**Solution:** an assistant that explains their case in plain language, quotes the exact rule, and says so when it can't find one.
 
 [Live demo](https://finple-alpha.vercel.app)
 
@@ -26,7 +26,7 @@ I build agentic workflows: AI agents that take on real tasks in finance, payment
 
 [Video](https://youtu.be/wYBuYsQYc8I)
 
-### [examen-de-voz](https://github.com/Walter102202/examen-de-voz) · Hack Infra Futuro 2026
+### [examen-de-voz](https://github.com/Walter102202/examen-de-voz) · Built at Hack Infra Futuro 2026
 
 **Problem:** companies test their voice agents by calling them themselves, so they never hear how real callers dictate an ID or a phone number.
 
